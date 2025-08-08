@@ -1,0 +1,28 @@
+.violet{
+    color: violet;
+}
+.red{
+    color: red;
+}
+.blue{
+    color: aqua;
+}
+.green{
+    color: greenyellow;
+}
+.yellow{
+    color: yellow;
+}
+.background{
+    background-color: black;
+    width: 40%;
+    height: 50%;
+    text-align: center;
+}
+.line{
+    border-color: red;
+    width: 100px;
+}
+.white{
+    color: aliceblue;
+}
